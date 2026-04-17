@@ -15,3 +15,5 @@ def load_dataframe(name_table: str, dataframe):
     except Exception as e:
         logger.error(f"Erro ao carregar dataframe '{name_table}': {e}")
         raise
+    finally:
+        engine.dispose()
